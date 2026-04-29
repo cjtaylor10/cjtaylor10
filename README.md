@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**cjtaylor10/cjtaylor10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Carson Taylor
 
-Here are some ideas to get you started:
+### Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### About
+
+I build software. I care about clean abstractions, sharp tooling, and writing code that other people can actually read six months later.
+
+This profile is a snapshot of what I'm working on and shipping. Pinned repos below are the projects I'm proudest of right now.
+
+### Currently
+
+- Building things worth building
+- Sharpening fundamentals — systems, data, design
+- Open to interesting problems
